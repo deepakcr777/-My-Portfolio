@@ -431,29 +431,48 @@ function initContactForm() {
   const form = document.getElementById('contactForm');
   const status = document.getElementById('formStatus');
 
+  // Replace this with your deployed Render service URL after deployment.
+  const API_URL = 'https://portfolio-contact-backend-ttla.onrender.com/api/contact';
+
   form.addEventListener('submit', async e => {
     e.preventDefault();
 
     const btn = form.querySelector('button[type="submit"]');
+    const btnText = btn.querySelector('.btn-text');
+
+    btn.disabled = true;
     btn.classList.add('loading');
+    if (btnText) btnText.textContent = 'Sending...';
     status.textContent = '';
     status.className = 'form-status';
 
-    const formData = new FormData(form);
-    const data = Object.fromEntries(formData);
+    const data = Object.fromEntries(new FormData(form).entries());
 
-    await new Promise(resolve => setTimeout(resolve, 1500));
+    try {
+      const response = await fetch(API_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(data)
+      });
 
-    if (data.name && data.email && data.message) {
-      status.textContent = '✓ Message sent successfully! I\'ll get back to you soon.';
+      const result = await response.json().catch(() => ({}));
+
+      if (!response.ok) {
+        throw new Error(result.error || 'Message could not be sent. Please try again.');
+      }
+
+      status.textContent = '✓ ' + (result.message || 'Message sent successfully!');
       status.classList.add('success');
       form.reset();
-    } else {
-      status.textContent = '✗ Please fill in all required fields.';
+    } catch (error) {
+      console.error('Contact form error:', error);
+      status.textContent = '✗ ' + (error.message || 'Unable to send your message. Please try again later.');
       status.classList.add('error');
+    } finally {
+      btn.disabled = false;
+      btn.classList.remove('loading');
+      if (btnText) btnText.textContent = 'Send Message';
     }
-
-    btn.classList.remove('loading');
   });
 }
 
