@@ -407,10 +407,24 @@ function initProjects() {
   });
 }
 
+
 /* ---- Timeline ---- */
 function initTimeline() {
   const timeline = document.getElementById('timeline');
-   timeline.innerHTML = PORTFOLIO_DATA.experience.map(item => `
+
+  if (!timeline || !PORTFOLIO_DATA.experience) {
+    console.error('Timeline element or education data not found');
+    return;
+  }
+/* ---- Timeline ---- */
+function initTimeline() {
+  const timeline = document.getElementById('timeline');
+
+  if (!timeline || !PORTFOLIO_DATA.experience) {
+    console.error('Timeline element or education data not found');
+    return;
+  }
+  timeline.innerHTML = PORTFOLIO_DATA.experience.map(item => `
     <div class="timeline-item reveal">
       <div class="timeline-dot"></div>
       <div class="timeline-content">
@@ -424,6 +438,8 @@ function initTimeline() {
       </div>
     </div>
   `).join('');
+
+  // Reveal dynamically created timeline items
   initScrollReveal();
 }
 
