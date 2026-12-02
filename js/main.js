@@ -424,6 +424,7 @@ function initTimeline() {
       </div>
     </div>
   `).join('');
+  initScrollReveal();
 }
 
 /* ---- Contact Form ---- */
