@@ -378,9 +378,30 @@ function initProjects() {
       </article>
     `).join('');
 
-    document.querySelectorAll('.project-card').forEach(card => {
-      card.addEventListener('click', () => openProjectModal(parseInt(card.dataset.id, 10)));
+  
+document.querySelectorAll('.project-card').forEach(card => {
+  card.addEventListener('click', () => {
+    openProjectModal(parseInt(card.dataset.id, 10));
+  });
+
+  const projectId = parseInt(card.dataset.id, 10);
+
+  if (projectId === 5) {
+    const projectImage = card.querySelector('.project-thumbnail');
+
+    projectImage.addEventListener('click', (event) => {
+      event.stopPropagation();
+      window.open(
+        'https://taskflow-h653.onrender.com',
+        '_blank',
+        'noopener,noreferrer'
+      );
     });
+
+    projectImage.style.cursor = 'pointer';
+  }
+});
+
 
     initScrollReveal();
   }
