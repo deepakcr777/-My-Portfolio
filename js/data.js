@@ -100,7 +100,7 @@ developer.learn();`,
       description: 'Web app fetching live weather data from a public API with search by city name.',
       image: 'https://deepakcr777.github.io/-My-Portfolio/images/weather.jpg.png',
       tags: ['JavaScript', 'REST API', 'HTML', 'CSS'],
-      liveUrl: '#',
+      liveUrl: 'https://deepakcr777.github.io/Weather-Dashboard/',
       githubUrl: '#',
       details: 'Full-stack learning project integrating a weather REST API with a responsive dashboard showing temperature, humidity, and forecast details.'
     }
