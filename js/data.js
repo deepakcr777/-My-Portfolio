@@ -101,7 +101,7 @@ developer.learn();`,
       image: 'https://deepakcr777.github.io/-My-Portfolio/images/weather.jpg.png',
       tags: ['JavaScript', 'REST API', 'HTML', 'CSS'],
       liveUrl: 'https://deepakcr777.github.io/Weather-Dashboard/',
-      githubUrl: '#',
+      githubUrl: 'https://github.com/deepakcr777/Weather-Dashboard',
       details: 'Full-stack learning project integrating a weather REST API with a responsive dashboard showing temperature, humidity, and forecast details.'
     }
   ],
