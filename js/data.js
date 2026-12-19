@@ -62,14 +62,14 @@ developer.learn();`,
     },
     {
       id: 3,
-      title: 'Python Automation Scripts',
+      title: 'AI Resume Analyzer',
       category: 'backend',
-      description: 'Collection of Python scripts for file handling, data processing, and task automation.',
-      image: 'linear-gradient(135deg, #43e97b 0%, #38f9d7 100%)',
+      description: 'An AI-powered platform that analyzes resumes, evaluates skills, identifies skill gaps, and compares resumes with job descriptions.',
+      image: 'https://deepakcr777.github.io/-My-Portfolio/images/resume-analyse.jpg.',
       tags: ['Python', 'Automation', 'CSV', 'APIs'],
       liveUrl: '#',
       githubUrl: '#',
-      details: 'Practical Python projects including bulk file renaming, CSV data analysis, web scraping basics, and REST API consumption — built to strengthen core programming skills.'
+     details: 'AI Resume Analyzer is a smart web application that helps job seekers improve their resumes. Users can upload their resumes in PDF format, analyze their skills, identify missing keywords, compare their profiles with job descriptions, and receive suggestions to improve their resumes. The application provides an analysis report with skill matching and resume improvement recommendations.',
     },
     {
       id: 4,
