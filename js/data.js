@@ -1,4 +1,4 @@
-const PORTFOLIO_DATA = 
+const PORTFOLIO_DATA = {
   typingRoles: [
     'Full-Stack Developer',
     'DevOps Enthusiast',
