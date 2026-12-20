@@ -38,17 +38,28 @@ developer.learn();`,
   ],
 
   projects: [
-    {
-      id: 1,
-      title: 'Student Management System',
-      category: 'fullstack',
-      description: 'Full-stack web app to manage student records, attendance, and grades with role-based access.',
-      image: './images/student-management.jpg',
-      tags: ['Python', 'Flask', 'MySQL', 'HTML/CSS'],
-      liveUrl: '#',
-      githubUrl: '#',
-      details: 'College mini-project built with Python Flask backend and MySQL database. Includes admin and student dashboards, CRUD operations, and responsive UI.'
-    },
+   
+{
+  id: 1,
+  title: 'SpotBack - Lost & Found Platform',
+  category: 'fullstack',
+  description: 'A smart Lost & Found platform that helps people recover missing belongings through item reporting, sighting reports, proof-based ownership verification, and secure communication.',
+  image: './images/spotback.jpg',
+  tags: [
+    'Python',
+    'Flask',
+    'PostgreSQL',
+    'JavaScript',
+    'HTML',
+    'CSS',
+    'Leaflet',
+    'REST API'
+  ],
+  liveUrl: 'https://spotback-98ah.onrender.com/',
+  githubUrl: 'https://github.com/deepakcr777/SpotBack',
+  details: 'SpotBack is a full-stack Lost & Found web application where users can report missing and found items, submit item sighting reports, upload proof of ownership, and communicate securely. It includes a separate administrator portal for managing users, item reports, ownership claims, sighting reports, website content, and platform activities.'
+},
+
     {
       id: 2,
       title: 'DevOps CI/CD Pipeline',
