@@ -44,7 +44,7 @@ developer.learn();`,
   title: 'SpotBack - Lost & Found Platform',
   category: 'fullstack',
   description: 'A smart Lost & Found platform that helps people recover missing belongings through item reporting, sighting reports, proof-based ownership verification, and secure communication.',
-  image: './images/spotback.jpg',
+  image: './images/spotback.jpg.png',
   tags: [
     'Python',
     'Flask',
