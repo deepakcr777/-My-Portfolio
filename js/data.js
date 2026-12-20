@@ -68,7 +68,7 @@ developer.learn();`,
       image: './images/resume-analyzer.jpg', 
       tags: ['Python', 'Flask', 'AI', 'NLP', 'HTML', 'CSS', 'JavaScript'],
       liveUrl: 'https://resumind-ai-m531.onrender.com/',
-      githubUrl: '',
+      githubUrl: 'https://github.com/deepakcr777/Resumind-AI',
       details: 'AI Resume Analyzer helps job seekers improve their resumes. Users can upload PDF resumes, analyze skills, compare their profiles with job descriptions, identify missing keywords, and receive resume improvement recommendations.'
     },
     {
