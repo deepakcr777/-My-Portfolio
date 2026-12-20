@@ -90,7 +90,7 @@ developer.learn();`,
       image: 'https://deepakcr777.github.io/-My-Portfolio/images/task-manager.jpg',
       tags: ['JavaScript', 'HTML', 'CSS', 'LocalStorage'],
       liveUrl: 'https://taskflow-h653.onrender.com',
-      githubUrl: '#',
+      githubUrl: 'https://github.com/deepakcr777/Task-Manager-App',
       details: 'Frontend project for managing daily tasks — add, edit, delete, and filter tasks with data persisted in browser local storage.'
     },
     {
