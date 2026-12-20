@@ -79,7 +79,7 @@ developer.learn();`,
       image: 'https://deepakcr777.github.io/-My-Portfolio/images/portfolio.jpg.png',
       tags: ['HTML', 'CSS', 'JavaScript', 'Responsive'],
       liveUrl: '#',
-      githubUrl: '#',
+      githubUrl: 'https://github.com/deepakcr777/-My-Portfolio',
       details: 'This portfolio site — designed and coded from scratch with particle effects, dark/light theme, project filtering, and mobile-first responsive layout.'
     },
     {
